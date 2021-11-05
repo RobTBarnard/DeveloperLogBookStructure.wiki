@@ -1,5 +1,3 @@
-This wiki is the structure.
-
 # Team name
 A paragraph or two about the team projects.  A bullet list of repos the team is responsible for and shortcuts to the below repo
 - Repo-1
